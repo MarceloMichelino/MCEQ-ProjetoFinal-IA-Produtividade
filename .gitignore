@@ -1,0 +1,3 @@
+dados/brutos/*.csv
+dados/limpos/*.csv
+__pycache__/

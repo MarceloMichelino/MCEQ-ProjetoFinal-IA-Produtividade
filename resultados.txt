@@ -1,0 +1,39 @@
+Linhas brutas: 246
+Tarefas excluídas por tempo ausente/<=0: 0
+Tarefas analisadas: 246 | desenvolvedores (blocos): 16
+
+== Estatística descritiva (minutos) ==
+                n  media     dp    q1  mediana     q3  media_geom  prev_sem_ia_mediana
+grupo                                                                                 
+IA permitida  136  119.5  118.1  40.8     76.0  154.2        79.8                 90.0
+IA proibida   110   90.9   89.4  40.0     65.0  104.0        64.3                 90.0
+Assimetria (tempo bruto): {'IA permitida': 2.04, 'IA proibida': 2.68}
+
+== ANOVA DBC (tipo II) em ln(tempo) ==
+                   sum_sq     df       F  PR(>F)
+C(ai_treatment)    3.3162    1.0  4.3677  0.0377
+C(dev_id)         16.9734   15.0  1.4904  0.1097
+Residual         173.8652  229.0     NaN     NaN
+
+beta (IA) = 0.2395  IC95% [0.0137; 0.4653]
+Razão de médias geométricas IA/sem IA = 1.271  IC95% [1.014; 1.592]
+Variação % = +27.1%  IC95% [+1.4%; +59.2%]
+F(1,229) = 4.368  p = 0.0377  -> rejeita H0 (alfa=0.05)
+Bloco (desenvolvedor): F = 1.490  p = 1.10e-01
+eta^2 parcial = 0.0187 | d (beta/sqrt(MSE)) = 0.275
+
+Shapiro-Wilk resíduos (ln): W = 0.9968  p = 0.8995
+Shapiro-Wilk resíduos (escala bruta, para comparação): W = 0.8509  p = 1.15e-14
+Levene (mediana) entre grupos, ln centrado no bloco: W = 2.1677  p = 0.1422
+
+Permutação estratificada (10000 perm., seed 2026): beta_obs = 0.2395  p bilateral = 0.0374
+
+== EXPLORATÓRIO (fora do protocolo) ==
+6a Welch ln(tempo), sem bloco: t = 1.920  p = 0.0561  razão = 1.241
+6b DBC + ln(previsto): razão = 1.133  IC95% [0.969; 1.326]  p = 0.1175
+6c Reprodução Becker et al.: variação = +0.188 (artigo original: +0.188)
+6d Razão prevista pelos devs (com IA / sem IA, média geométrica): 0.752 (-24.8%)
+6e Sensibilidade (poder 80%): d mínimo = 0.361 -> razão detectável >= 1.369 ou <= 0.730
+Total de testes de hipótese relatados: 2 confirmatórios (DBC + permutação) e 3 exploratórios (6a, 6b, 6c).
+
+Figura salva em figuras/figura1.png
