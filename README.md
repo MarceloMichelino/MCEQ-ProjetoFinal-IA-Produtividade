@@ -1,6 +1,9 @@
 # MCEQ 12576 – Projeto Final: permissão de uso de IA × tempo de implementação
 
-**Equipe:** Marcelo Oliveira, Mateus Mergulhão, Caiuã Soares (Engenharia de Software, PUC-Campinas, 2º sem. 2026)
+**Equipe:** Marcelo Oliveira,
+Mateus Mergulhão RA:24012785
+Caiuã Soares
+(Engenharia de Software, PUC-Campinas, 2º sem. 2026)
 
 ## Pergunta
 Em tarefas reais de manutenção e evolução de projetos open source maduros, realizadas por desenvolvedores experientes,
