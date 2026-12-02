@@ -2,7 +2,7 @@
 
 **Equipe:** Marcelo Oliveira,
 Mateus Mergulhão RA:24012785
-Caiuã Soares
+Caiuã Soares RA: 24006976
 (Engenharia de Software, PUC-Campinas, 2º sem. 2026)
 
 ## Pergunta
